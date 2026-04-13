@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#1f2b49",
+                    "on-primary": "#101b8b",
+                    "on-tertiary-fixed": "#270048",
+                    "inverse-primary": "#4954bc",
+                    "secondary-fixed": "#d8e3fb",
+                    "primary-fixed": "#8d98ff",
+                    "secondary-container": "#3c475a",
+                    "secondary-fixed-dim": "#cad5ed",
+                    "secondary-dim": "#cad5ed",
+                    "outline-variant": "#40485d",
+                    "outline": "#6d758c",
+                    "surface-dim": "#060e20",
+                    "on-surface": "#dee5ff",
+                    "primary-container": "#8d98ff",
+                    "tertiary-fixed-dim": "#c488ff",
+                    "surface": "#060e20",
+                    "on-background": "#dee5ff",
+                    "surface-container-high": "#141f38",
+                    "surface-tint": "#9fa7ff",
+                    "surface-container-low": "#091328",
+                    "tertiary-dim": "#be83fa",
+                    "on-secondary-container": "#c5d1e8",
+                    "tertiary-fixed": "#cd9bff",
+                    "error": "#ff6e84",
+                    "surface-container": "#0f1930",
+                    "on-secondary-fixed": "#354053",
+                    "on-secondary-fixed-variant": "#515c70",
+                    "tertiary-container": "#bc80f8",
+                    "surface-variant": "#192540",
+                    "on-tertiary-fixed-variant": "#53108c",
+                    "on-primary-fixed-variant": "#0c1889",
+                    "secondary": "#d8e3fb",
+                    "on-secondary": "#475266",
+                    "inverse-on-surface": "#4d556b",
+                    "on-primary-fixed": "#000000",
+                    "primary-dim": "#8a95ff",
+                    "inverse-surface": "#faf8ff",
+                    "on-error-container": "#ffb2b9",
+                    "surface-container-highest": "#192540",
+                    "error-dim": "#d73357",
+                    "background": "#060e20",
+                    "error-container": "#a70138",
+                    "on-tertiary-container": "#2e0055",
+                    "on-error": "#490013",
+                    "surface-container-lowest": "#000000",
+                    "primary-fixed-dim": "#7f8af6",
+                    "on-surface-variant": "#a3aac4",
+                    "primary": "#9fa7ff",
+                    "tertiary": "#c890ff",
+                    "on-primary-container": "#000a7b",
+                    "on-tertiary": "#400072"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(25, 37, 64, 0.4);
+        backdrop-filter: blur(12px);
+      }
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #060e20;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #40485d;
+        border-radius: 10px;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased selection:bg-primary-container/30">
+<!-- TopAppBar -->
+<nav class="bg-[#060e20]/60 backdrop-blur-xl fixed top-0 w-full z-50">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#9fa7ff]" style="font-variation-settings: 'FILL' 0;">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-[#dee5ff] uppercase font-headline">KHAN.ENGINEER</span>
+</div>
+<div class="hidden md:flex gap-8 items-center font-headline tracking-tight">
+<a class="text-[#a3aac4] hover:text-[#dee5ff] transition-colors duration-300" href="index.html">Home</a>
+<a class="text-[#a3aac4] hover:text-[#dee5ff] transition-colors duration-300" href="about.html">About</a>
+<a class="text-[#a3aac4] hover:text-[#dee5ff] transition-colors duration-300" href="portfolio.html">Work</a>
+<a class="text-[#9fa7ff] font-bold border-b-2 border-[#9fa7ff] pb-1" href="chatbot.html">Chat</a>
+</div>
+<button class="bg-[#8d98ff]/20 text-[#9fa7ff] px-5 py-1.5 rounded-full font-headline text-sm font-bold hover:bg-[#8d98ff]/30 transition-all active:scale-95">
+                Contact
+            </button>
+</div>
+</nav>
+<!-- Main Content: Chat Interface -->
+<main class="min-h-screen pt-24 pb-32 px-4 md:px-8 max-w-3xl mx-auto flex flex-col relative overflow-hidden">
+<!-- Subtle background glow -->
+<div class="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full -z-10 pointer-events-none">
+<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-tertiary/10 rounded-full blur-[100px]"></div>
+</div>
+<!-- Chat Header -->
+<div class="flex flex-col items-center mb-12 text-center">
+<div class="w-20 h-20 rounded-full bg-surface-container-high p-1 mb-4 relative">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary to-tertiary rounded-full animate-pulse opacity-20"></div>
+<img alt="Khan Adjarani" class="w-full h-full rounded-full object-cover relative z-10" data-alt="Close-up portrait of a professional male engineer with a slight smile in a high-tech studio environment with soft blue accent lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt73dHcVqVzB13ie4hii3nb4e6BpsvXKFSCSrLYEyyZSccB-C5YjXUwSYxk2OZFTsegBqfOmRIpZJv9DpOGD14t1Cs2lvGb-U_c4twttFjXuuFJy4MQgMVFpnE4iqajtlUExhrtVLUdQeFbxDksv1QVwvvvfuj2Zkn9HFKvfjEilATn1GGXQu7v6jVltBO6nz4UuLN6kEBHDXyDXLDxZVjhdJJsvldVY4MidQhW7-tWg170Ne5FvHcVa1WoCtxLWvkPvX19TdjKp6d"/>
+<div class="absolute bottom-1 right-1 w-4 h-4 bg-emerald-500 border-2 border-surface rounded-full z-20"></div>
+</div>
+<h1 class="font-headline text-2xl font-bold tracking-tight text-on-surface">KHAN ADJARANI</h1>
+<p class="text-on-surface-variant text-sm font-label uppercase tracking-widest mt-1">Autonomous Agent • Online</p>
+</div>
+<!-- Chat Bubbles Area -->
+<div class="flex flex-col gap-6 flex-grow">
+<!-- Bot Message -->
+<div class="flex flex-col gap-2 max-w-[85%] animate-fade-in">
+<div class="glass-card p-4 rounded-2xl rounded-tl-none border-l border-primary/20">
+<p class="text-on-surface leading-relaxed text-sm">
+                        Hello. I am the digital twin of Khan. I specialize in cloud architecture and distributed systems. How can I assist your engineering project today?
+                    </p>
+</div>
+<span class="text-[10px] font-label text-on-surface-variant/60 ml-1 uppercase">10:42 AM</span>
+</div>
+<!-- User Message -->
+<div class="flex flex-col gap-2 max-w-[85%] self-end items-end">
+<div class="bg-primary-container/20 p-4 rounded-2xl rounded-tr-none border-r border-tertiary/20">
+<p class="text-on-surface leading-relaxed text-sm">
+                        I'm looking for a technical breakdown of your recent work with event-driven architectures.
+                    </p>
+</div>
+<span class="text-[10px] font-label text-on-surface-variant/60 mr-1 uppercase">10:43 AM</span>
+</div>
+<!-- Bot Message -->
+<div class="flex flex-col gap-2 max-w-[85%]">
+<div class="glass-card p-4 rounded-2xl rounded-tl-none border-l border-primary/20">
+<p class="text-on-surface leading-relaxed text-sm mb-3">
+                        Certainly. My approach focuses on decoupling services via Kafka or RabbitMQ to ensure high availability and eventual consistency.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-highest px-3 py-1 rounded text-[10px] font-label text-primary uppercase">Scalability</span>
+<span class="bg-surface-container-highest px-3 py-1 rounded text-[10px] font-label text-tertiary uppercase">Resilience</span>
+</div>
+</div>
+<span class="text-[10px] font-label text-on-surface-variant/60 ml-1 uppercase">10:44 AM</span>
+</div>
+<!-- Bot Thinking Placeholder -->
+<div class="flex gap-1.5 ml-2 mt-2">
+<div class="w-1.5 h-1.5 bg-primary/40 rounded-full"></div>
+<div class="w-1.5 h-1.5 bg-primary/40 rounded-full"></div>
+<div class="w-1.5 h-1.5 bg-primary/40 rounded-full"></div>
+</div>
+</div>
+</main>
+<!-- Fixed Input Field Container -->
+<div class="fixed bottom-0 left-0 w-full px-4 pb-8 pt-4 md:pb-12 bg-gradient-to-t from-surface to-transparent z-40">
+<div class="max-w-3xl mx-auto relative">
+<div class="glass-card rounded-full p-2 flex items-center shadow-[0_20px_40px_rgba(159,167,255,0.08)] border border-outline-variant/10">
+<button class="p-3 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">attach_file</span>
+</button>
+<input class="flex-grow bg-transparent border-none focus:ring-0 text-on-surface placeholder:text-outline text-sm px-2 font-body" placeholder="Type a technical query..." type="text"/>
+<button class="bg-primary hover:bg-primary-fixed h-10 w-10 rounded-full flex items-center justify-center text-on-primary-container shadow-[0_0_15px_rgba(159,167,255,0.4)] active:scale-90 transition-all ml-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</div>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-6 py-4 md:hidden bg-[#060e20]/80 backdrop-blur-2xl rounded-t-3xl shadow-[0px_20px_40px_rgba(159,167,255,0.08)]">
+<a class="flex flex-col items-center justify-center text-[#a3aac4] p-2 hover:text-[#dee5ff]" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#a3aac4] p-2 hover:text-[#dee5ff]" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">About</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#a3aac4] p-2 hover:text-[#dee5ff]" href="#">
+<span class="material-symbols-outlined">deployed_code</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#8d98ff]/20 text-[#9fa7ff] rounded-2xl p-2 shadow-[0_0_15px_rgba(159,167,255,0.3)]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">forum</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Chat</span>
+</a>
+</nav>
+<!-- Footer (Suppressed based on logic but included for structural reference if desktop) -->
+<footer class="hidden md:flex bg-[#060e20] relative overflow-hidden flex-col items-center gap-6 w-full py-12 px-8 border-t border-[#dee5ff]/5 mt-20">
+<div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(circle at center, rgba(200,144,255,0.1) 0%, transparent 70%);"></div>
+<div class="flex gap-8 font-label text-sm uppercase tracking-widest text-[#a3aac4] relative z-10">
+<a class="hover:text-[#9fa7ff] transition-all hover:translate-y-[-2px]" href="#">GitHub</a>
+<a class="hover:text-[#9fa7ff] transition-all hover:translate-y-[-2px]" href="#">LinkedIn</a>
+<a class="hover:text-[#9fa7ff] transition-all hover:translate-y-[-2px]" href="#">Source</a>
+</div>
+<div class="text-[#dee5ff] font-['Space_Grotesk'] text-xs opacity-50 relative z-10">
+            © 2024 KHAN ADJARANI • BUILT FOR THE ETHER
+        </div>
+</footer>
+</body></html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KHAN.ENGINEER | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#1f2b49",
+                        "on-primary": "#101b8b",
+                        "on-tertiary-fixed": "#270048",
+                        "inverse-primary": "#4954bc",
+                        "secondary-fixed": "#d8e3fb",
+                        "primary-fixed": "#8d98ff",
+                        "secondary-container": "#3c475a",
+                        "secondary-fixed-dim": "#cad5ed",
+                        "secondary-dim": "#cad5ed",
+                        "outline-variant": "#40485d",
+                        "outline": "#6d758c",
+                        "surface-dim": "#060e20",
+                        "on-surface": "#dee5ff",
+                        "primary-container": "#8d98ff",
+                        "tertiary-fixed-dim": "#c488ff",
+                        "surface": "#060e20",
+                        "on-background": "#dee5ff",
+                        "surface-container-high": "#141f38",
+                        "surface-tint": "#9fa7ff",
+                        "surface-container-low": "#091328",
+                        "tertiary-dim": "#be83fa",
+                        "on-secondary-container": "#c5d1e8",
+                        "tertiary-fixed": "#cd9bff",
+                        "error": "#ff6e84",
+                        "surface-container": "#0f1930",
+                        "on-secondary-fixed": "#354053",
+                        "on-secondary-fixed-variant": "#515c70",
+                        "tertiary-container": "#bc80f8",
+                        "surface-variant": "#192540",
+                        "on-tertiary-fixed-variant": "#53108c",
+                        "on-primary-fixed-variant": "#0c1889",
+                        "secondary": "#d8e3fb",
+                        "on-secondary": "#475266",
+                        "inverse-on-surface": "#4d556b",
+                        "on-primary-fixed": "#000000",
+                        "primary-dim": "#8a95ff",
+                        "inverse-surface": "#faf8ff",
+                        "on-error-container": "#ffb2b9",
+                        "surface-container-highest": "#192540",
+                        "error-dim": "#d73357",
+                        "background": "#060e20",
+                        "error-container": "#a70138",
+                        "on-tertiary-container": "#2e0055",
+                        "on-error": "#490013",
+                        "surface-container-lowest": "#000000",
+                        "primary-fixed-dim": "#7f8af6",
+                        "on-surface-variant": "#a3aac4",
+                        "primary": "#9fa7ff",
+                        "tertiary": "#c890ff",
+                        "on-primary-container": "#000a7b",
+                        "on-tertiary": "#400072"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        .glass-card {
+            background: rgba(25, 37, 64, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .technical-grid {
+            background-size: 20px 20px;
+            background-image: radial-gradient(circle, rgba(64, 72, 93, 0.15) 1px, transparent 1px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body technical-grid min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#060e20]/60 backdrop-blur-xl fixed top-0 w-full z-50">
+<nav class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#9fa7ff]">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-[#dee5ff] uppercase font-headline">KHAN.ENGINEER</span>
+</div>
+<div class="hidden md:flex gap-8 items-center font-headline text-sm uppercase tracking-widest">
+<a class="text-[#a3aac4] hover:text-[#dee5ff]" href="index.html">Home</a>
+<a class="text-[#a3aac4] hover:text-[#dee5ff]" href="about.html">About</a>
+<a class="text-[#9fa7ff] font-bold border-b-2 border-[#9fa7ff] pb-1" href="portfolio.html">Work</a>
+<a class="text-[#a3aac4] hover:text-[#dee5ff]" href="chatbot.html">Chat</a>
+</div>
+<button class="bg-[#8d98ff]/20 text-[#9fa7ff] px-6 py-2 rounded-full font-headline text-sm hover:bg-[#dee5ff]/5 transition-all active:scale-95">
+                Contact
+            </button>
+</nav>
+</header>
+<main class="pt-32 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-20">
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tighter mb-4 leading-none">
+                DIGITAL <span class="text-primary">ARTIFACTS</span><br/>
+                &amp; SYSTEMS.
+            </h1>
+<p class="text-on-surface-variant text-lg max-w-xl font-light leading-relaxed">
+                Khan Adjarani focuses on the intersection of <span class="text-tertiary">embedded intelligence</span> and high-performance engineering.
+            </p>
+</section>
+<!-- Bento Portfolio Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Main Featured: Embedded FPGA -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-full bg-surface-container-high transition-all duration-500 hover:shadow-[0_0_40px_rgba(159,167,255,0.15)]">
+<div class="absolute inset-0 bg-gradient-to-br from-tertiary/10 to-transparent opacity-50"></div>
+<div class="p-8 md:p-12 relative h-full flex flex-col justify-between min-h-[400px]">
+<div>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 bg-surface-container-highest rounded-lg text-[10px] font-label uppercase tracking-widest text-tertiary-fixed">Hardware</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-lg text-[10px] font-label uppercase tracking-widest text-primary-fixed">Verilog</span>
+</div>
+<h2 class="font-headline text-4xl font-bold mb-4">Embedded / FPGA project</h2>
+<p class="text-on-surface-variant max-w-md">Architecting high-frequency signal processing units using custom FPGA logic and embedded C drivers.</p>
+</div>
+<div class="mt-8">
+<div class="flex items-center gap-4 text-primary group-hover:gap-6 transition-all">
+<span class="font-headline uppercase tracking-widest text-xs font-bold">Explore Architecture</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-[-10%] right-[-5%] w-2/3 h-2/3 opacity-20 group-hover:opacity-40 transition-opacity">
+<img class="w-full h-full object-contain" data-alt="Close-up of a high-tech FPGA circuit board with intricate copper pathways and glowing blue microchips in a dark laboratory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwGoIncmBwVEo9yw8BTGqFNLHpumI-KVxT8NnOeNci0YcOKUD3feIZUwe2BtLBayShhl99aMjURoebrTQKKJMDVsrIfSZruXt-aAl2NnWZRod-dU9PyHtMXMnLvfBscDC-4Y6CTbZPChV8QzKQB4YW9Hx5SNAzXNl7nVd_GdCwopfskKvTLC1_vlg18YSGUIBd7piht05icSEV3kBpaQm5aKiU49VJh25hOnn5gJMp4wCEhjxqtC-CRzAonFd-FB3HSgL7Vwlqh6o6"/>
+</div>
+</div>
+<!-- Side Card: Technical Stack -->
+<div class="md:col-span-4 glass-card p-8 rounded-full border border-outline-variant/10 flex flex-col justify-center items-center text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">memory</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">Core Stack</h3>
+<p class="text-on-surface-variant text-sm font-label mb-6">Optimized for low-latency performance and hardware reliability.</p>
+<div class="flex flex-wrap justify-center gap-2">
+<span class="text-[10px] text-on-surface-variant border border-outline-variant/30 px-2 py-1 rounded">VHDL</span>
+<span class="text-[10px] text-on-surface-variant border border-outline-variant/30 px-2 py-1 rounded">RTOS</span>
+<span class="text-[10px] text-on-surface-variant border border-outline-variant/30 px-2 py-1 rounded">ARM M4</span>
+<span class="text-[10px] text-on-surface-variant border border-outline-variant/30 px-2 py-1 rounded">Rust</span>
+</div>
+</div>
+<!-- Second Major Project: Coffee Vending Machine -->
+<div class="md:col-span-12 group relative overflow-hidden rounded-full bg-surface-container-high transition-all duration-500 hover:shadow-[0_0_40px_rgba(200,144,255,0.1)]">
+<div class="flex flex-col md:flex-row items-stretch">
+<div class="md:w-1/2 p-8 md:p-16 relative z-10">
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 bg-surface-container-highest rounded-lg text-[10px] font-label uppercase tracking-widest text-primary-fixed">IoT</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-lg text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Systems Design</span>
+</div>
+<h2 class="font-headline text-4xl md:text-5xl font-bold mb-6">Coffee Vending Machine</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                            A fully autonomous brewing system integrating precise fluid dynamics control with a reactive user interface. Built for reliability in high-traffic environments.
+                        </p>
+<button class="flex items-center gap-4 bg-primary-container text-on-primary-container px-8 py-4 rounded-full font-headline text-sm font-bold active:scale-95 transition-transform">
+                            VIEW CASE STUDY
+                            <span class="material-symbols-outlined">menu_book</span>
+</button>
+</div>
+<div class="md:w-1/2 h-80 md:h-auto relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-high via-transparent to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Cinematic close-up of a sleek black coffee vending machine interface with glowing purple LED accents and steam rising from a cup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL3uCZAu6rndEnuc0Zsw98xRvjb4AAxSkZYtACftM5wTA8bYx3T3A-Kg0C4Pb_CrtNQNqeQbZ-UneLMPE9NVnbj4PYWKfgV1yvRI8_NNiab8jTWzbmh8i89uR23TlVmjcJZgLm94eR5LiBq9GhOe_izrGDGOIwbIf0xJESUs4AM_fXHhnrhQrbnjy7MHrpOwSDGUhzF1ziEJcQo8UHXJa5DoAsrjPwswp6ltyDWuDTeH8u9lV9VvJyl0jVelWLvwbePYEhsfN7QtkP"/>
+</div>
+</div>
+</div>
+<!-- Small Profile Bento -->
+<div class="md:col-span-6 bg-surface-container-low p-8 rounded-full flex items-center gap-6">
+<div class="w-20 h-20 rounded-full overflow-hidden flex-shrink-0 grayscale hover:grayscale-0 transition-all border-2 border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Portrait of a professional engineer in a dark studio setting with soft purple rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvnYlYgxgb_m7M-rXTOae93aD6Fe9-llK09Hb9oOJWN9yd-idcNicBz0xyiaFDeuxHOzHUPkfe8yKDGZq9CS_7JpwNx62JNhMwwV6xCmVQOYL3d4dp44arqx7NMHegV9tEmIR3RgCqebWbbiVHJESkwy_GABJL7gyDg3DDAAPABCQN2NLM9VvWzhZRywarMNRdMCOaZUSfTaGaV6_utQ4RxQnW0y-lv3odsN4MxpnCbLA5165gpYF79LuTYN_n-NPXr-cAh7ds_p1t"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg">Khan Adjarani</h4>
+<p class="text-on-surface-variant text-sm">Full-Stack Embedded Engineer based in the Ether. Currently exploring the limits of FPGA-based neural networks.</p>
+</div>
+</div>
+<!-- Stats/Metric Bento -->
+<div class="md:col-span-6 glass-card p-8 rounded-full flex justify-around items-center">
+<div class="text-center">
+<p class="text-3xl font-headline font-bold text-primary">04+</p>
+<p class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Years Exp</p>
+</div>
+<div class="w-[1px] h-12 bg-outline-variant/20"></div>
+<div class="text-center">
+<p class="text-3xl font-headline font-bold text-tertiary">12</p>
+<p class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Engines Built</p>
+</div>
+<div class="w-[1px] h-12 bg-outline-variant/20"></div>
+<div class="text-center">
+<p class="text-3xl font-headline font-bold text-on-surface">99%</p>
+<p class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Uptime Goal</p>
+</div>
+</div>
+</div>
+<!-- Section Spacing -->
+<div class="h-32"></div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#060e20] relative overflow-hidden border-t border-[#dee5ff]/5 w-full py-12 px-8 mt-20">
+<div class="max-w-7xl mx-auto flex flex-col items-center gap-6">
+<div class="font-headline text-2xl font-bold tracking-tighter text-[#dee5ff] uppercase">KHAN.ENGINEER</div>
+<div class="flex gap-8">
+<a class="font-body text-sm tracking-wide text-[#a3aac4] hover:text-[#9fa7ff] transition-all hover:translate-y-[-2px]" href="#">GitHub</a>
+<a class="font-body text-sm tracking-wide text-[#a3aac4] hover:text-[#9fa7ff] transition-all hover:translate-y-[-2px]" href="#">LinkedIn</a>
+<a class="font-body text-sm tracking-wide text-[#a3aac4] hover:text-[#9fa7ff] transition-all hover:translate-y-[-2px]" href="#">Source</a>
+</div>
+<p class="font-body text-xs tracking-widest text-[#a3aac4]/50 uppercase mt-4">© 2024 KHAN ADJARANI • BUILT FOR THE ETHER</p>
+</div>
+<div class="absolute inset-0 pointer-events-none opacity-20" style="background: radial-gradient(circle at center, rgba(200,144,255,0.1) 0%, transparent 70%);"></div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-6 py-4 md:hidden bg-[#060e20]/80 backdrop-blur-2xl rounded-t-3xl shadow-[0px_20px_40px_rgba(159,167,255,0.08)]">
+<a class="flex flex-col items-center justify-center text-[#a3aac4] p-2 hover:text-[#dee5ff]" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-headline text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#a3aac4] p-2 hover:text-[#dee5ff]" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-headline text-[10px] uppercase tracking-widest mt-1">About</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#8d98ff]/20 text-[#9fa7ff] rounded-2xl p-2 shadow-[0_0_15px_rgba(159,167,255,0.3)] active:scale-110 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">deployed_code</span>
+<span class="font-headline text-[10px] uppercase tracking-widest mt-1">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#a3aac4] p-2 hover:text-[#dee5ff]" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="font-headline text-[10px] uppercase tracking-widest mt-1">Chat</span>
+</a>
+</nav>
+</body></html>
